@@ -79,7 +79,7 @@ pip install pytm
 Генерация DFD:
 
 ```bash
-python3 order_process_model.py --dfd
+python3 order_process_model.py --dfd | dot -Tpng -o dfd.png
 ```
 
 После выполнения должна быть сформирована диаграмма `dfd.png`. Если генерация изображения завершается ошибкой, проверьте наличие Graphviz и команды `dot` в PATH.
